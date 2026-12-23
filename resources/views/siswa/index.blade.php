@@ -18,7 +18,7 @@
     <table class="table table-striped mb-0">
         <thead>
             <tr>
-                <th>NISN</th><th>Nama</th><th>Kelas</th><th>No. Orang Tua</th><th>Total Poin</th><th class="text-end">Aksi</th>
+                <th>NIS</th><th>Nama</th><th>Kelas</th><th>No. Orang Tua</th><th>Total Poin</th><th class="text-end">Aksi</th>
             </tr>
         </thead>
         <tbody>
