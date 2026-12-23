@@ -23,7 +23,7 @@
         </thead>
         <tbody>
         @forelse ($siswas as $siswa)
-            @php
+            @phpgit
                 $poin = (int) $siswa->pelanggarans_sum_poin;
                 $warna = $poin >= 75 ? 'danger' : ($poin >= 40 ? 'warning' : 'success');
             @endphp
